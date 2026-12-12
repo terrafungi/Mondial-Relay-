@@ -1,0 +1,4 @@
+mr-data/
+config.local.php
+.env
+.DS_Store
